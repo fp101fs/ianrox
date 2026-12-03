@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>kavin</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* Base page styling matching exact background tone and crisp font rendering */
+    :root {
+      --bg-dark: #1d1c2a;
+      --mint-accent: #9ef5a7;
+      --icon-lavender: #c5bdc9;
+      --footer-text: #e4e4ea;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html,
+    body {
+      height: 100%;
+      background-color: var(--bg-dark);
+      color: var(--footer-text);
+      font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    /* Custom subtle hover states for navigation and showcase items */
+    .nav-link {
+      color: var(--mint-accent);
+      transition: opacity 0.2s ease, transform 0.2s ease;
+    }
+
+    .nav-link:hover {
+      opacity: 0.8;
+    }
+
+    .showcase-icon {
+      color: var(--icon-lavender);
+      transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.28s ease;
+    }
+
+    .showcase-icon:hover {
+      transform: translateY(-4px);
+      opacity: 0.92;
+    }
+
+    .github-link {
+      color: var(--icon-lavender);
+      transition: opacity 0.2s ease, transform 0.2s ease;
+    }
+
+    .github-link:hover {
+      opacity: 0.82;
+      transform: translateY(-1px);
+    }
+  </style>
+</head>
+<body class="min-h-screen w-full flex flex-col justify-between selection:bg-[#9ef5a7]/20 selection:text-[#9ef5a7]">
+
+  <!-- Main Outer Container matching the generous horizontal margins (~11.4% on desktop) -->
+  <div class="w-full max-w-[1440px] mx-auto min-h-screen flex flex-col justify-between px-6 sm:px-14 md:px-24 lg:px-[132px] pt-[36px] sm:pt-[44px] pb-[36px] sm:pb-[48px]">
+
+    <!-- Top Navigation Bar -->
+    <header class="w-full flex items-center justify-between">
+      <!-- Brand Name -->
+      <a href="#home" class="nav-link text-[17px] font-normal tracking-[-0.01em] leading-none rounded">
+        kavin
+      </a>
+
+      <!-- Right Navigation Links -->
+      <nav aria-label="Primary Navigation" class="flex items-center gap-6 sm:gap-[38px]">
+        <a href="#home" class="nav-link text-[18px] sm:text-[19px] font-normal tracking-[-0.01em] leading-none rounded">
+          Home
+        </a>
+        <a href="#services" class="nav-link text-[18px] sm:text-[19px] font-normal tracking-[-0.01em] leading-none rounded">
+          Services
+        </a>
+        <a href="#contact" class="nav-link text-[18px] sm:text-[19px] font-normal tracking-[-0.01em] leading-none rounded">
+          Contact
+        </a>
+      </nav>
+    </header>
+
+    <!-- Center Showcase Row: 6 Custom Vector SVG Icons -->
+    <main class="w-full flex-1 flex items-center justify-center my-auto pb-[3.5vh]">
+      <div class="w-full grid grid-cols-2 sm:grid-cols-3 lg:flex lg:items-center lg:justify-between gap-y-12 gap-x-8 lg:gap-0">
+
+        <!-- 1. S logo (links to Slopifi) -->
+        <a href="https://slopifi.vercel.app" target="_blank" rel="noopener noreferrer" aria-label="Slopifi" class="showcase-icon flex items-center justify-center lg:justify-start rounded-xl">
+          <svg class="h-[115px] sm:h-[132px] lg:h-[144px] w-auto" viewBox="0 0 1000 1000" fill="currentColor" fill-rule="evenodd" xmlns="http://www.w3.org/2000/svg">
+            <path d="M 519.83691,0.40204111 C 243.89495,-10.566117 11.324418,204.22689 0.40196015,480.16716 -10.56619,756.10802 204.27254,988.63153 480.16822,999.60014 756.10908,1010.5687 988.63259,795.77668 999.6012,519.83586 1010.5241,243.89502 795.72919,11.324491 519.83691,0.40204111 Z M 730.88041,732.84507 c -6.21431,10.96861 -18.32578,16.45433 -30.11722,14.80861 -3.60862,-0.50276 -7.22003,-1.69138 -10.60006,-3.61144 -66.08302,-37.61156 -138.10896,-62.10592 -214.06349,-72.80023 -75.95453,-10.6943 -151.95474,-6.9914 -225.8521,10.96862 -16.0412,3.88289 -32.17353,-5.94289 -36.05783,-21.98292 -3.88458,-16.04005 5.94088,-32.17438 21.98178,-36.05725 81.25624,-19.74291 164.79648,-23.81153 248.24535,-12.06578 83.4488,11.74575 162.60332,38.66301 235.3121,80.02311 14.30574,8.18006 19.3315,26.36867 11.19716,40.71728 z m 65.71733,-131.25183 c -10.19144,18.82864 -33.77153,25.86867 -52.60013,15.67719 -77.32598,-41.81727 -161.04905,-69.28308 -248.84074,-81.6231 -87.79169,-12.3372 -175.80913,-9.00286 -261.68167,9.87144 -4.66144,1.00586 -9.27717,1.18862 -13.75576,0.54862 -15.58404,-2.19449 -28.92866,-13.80003 -32.49324,-30.11722 -4.61572,-20.92864 8.63746,-41.63159 29.56838,-46.24872 94.91885,-20.88578 192.21632,-24.58578 289.19373,-10.96861 96.93171,13.62005 189.47485,43.96586 274.93509,90.21458 18.87437,10.19144 25.86581,33.7258 15.67434,52.60013 z m 72.8488,-147.93189 c -9.59716,18.46292 -29.56866,28.0144 -49.03727,25.27154 -5.2572,-0.73138 -10.42006,-2.37724 -15.40292,-4.93431 -90.02883,-46.84303 -187.00627,-77.78311 -288.23229,-91.99744 -101.22603,-14.21148 -203.00348,-11.19431 -302.44749,9.00289 -25.86636,5.25716 -51.04758,-11.46862 -56.30303,-37.29153 -5.25573,-25.86581 11.47089,-51.04588 37.29183,-56.30304 110.13804,-22.34664 222.74407,-25.68265 334.75585,-9.96289 112.01463,15.72291 219.31783,49.9973 319.03813,101.8689 23.39723,12.15431 32.49153,40.99156 20.33719,64.39161 z" />
+          </svg>
+        </a>
+
+        <!-- 2. N (links to nf-fetch) -->
+        <a href="https://nf-fetch.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="nf-fetch" class="showcase-icon flex items-center justify-center rounded-xl">
+          <svg class="h-[115px] sm:h-[132px] lg:h-[144px] w-auto" viewBox="124.528 16 262.944 480" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+            <path d="m216.398 16h-91.87v480c30.128-7.135 61.601-10.708 91.87-12.052z" />
+            <path d="m387.472 496v-480h-91.87v468.904c53.636 3.416 91.87 11.096 91.87 11.096z" />
+            <path d="m387.472 496-171.074-480h-91.87l167.03 468.655c55.75 3.276 95.914 11.345 95.914 11.345z" />
+          </svg>
+        </a>
+
+        <!-- 3. StarCraft II logo (links to Slopcraft) -->
+        <a href="https://slopcraft.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Slopcraft" class="showcase-icon flex items-center justify-center rounded-xl">
+          <svg class="h-[115px] sm:h-[132px] lg:h-[144px] w-auto" viewBox="0 20 1200 1160" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+            <g transform="translate(0,1200) scale(0.1,-0.1)">
+              <path d="M4009 11749 c-95 -10 -281 -60 -529 -141 -237 -77 -1326 -465 -1384 -493 -54 -26 -115 -90 -144 -153 -50 -110 -28 -248 56 -344 34 -37 75 -60 237 -130 299 -130 583 -409 729 -719 51 -107 97 -242 116 -341 l14 -68 1328 0 1329 0 -3 733 -3 732 -33 67 c-18 36 -49 81 -70 100 -112 101 -1004 579 -1277 685 -182 70 -253 84 -366 72z" />
+              <path d="M7792 11740 c-208 -56 -603 -250 -1171 -573 -247 -141 -297 -181 -343 -275 l-33 -67 -3 -732 -3 -733 1329 0 1329 0 12 68 c19 102 76 265 134 379 168 331 461 596 806 728 162 62 252 209 221 363 -15 70 -31 102 -77 153 -57 63 -1 40 -878 356 -891 320 -1140 383 -1323 333z" />
+              <path d="M1993 8865 c-332 -60 -620 -300 -733 -612 -51 -141 -60 -223 -60 -534 l0 -279 1634 0 1633 0 176 -180 176 -180 716 894 c393 492 715 897 715 900 0 3 -942 6 -2092 5 -1670 -1 -2107 -3 -2165 -14z" />
+              <path d="M7450 8873 c-288 -48 -608 -390 -870 -928 -64 -131 -220 -485 -220 -499 0 -3 708 -6 1574 -6 l1573 0 176 -180 176 -180 716 894 c393 492 715 897 715 900 0 7 -3800 6 -3840 -1z" />
+              <path d="M2280 5760 l1080 -1440 -433 0 -434 0 -176 180 -176 181 -715 -894 c-394 -492 -716 -898 -716 -901 0 -11 3823 -7 3906 5 450 62 791 387 885 842 18 87 20 125 16 257 -10 309 -71 445 -390 867 -182 242 -832 1103 -1560 2068 l-204 270 -1082 3 -1081 2 1080 -1440z" />
+              <path d="M6252 7033 c-235 -630 -316 -1338 -221 -1932 69 -435 220 -787 506 -1179 372 -509 829 -842 1333 -971 197 -50 331 -65 565 -65 301 0 520 37 830 138 225 74 438 171 621 282 86 52 836 576 831 580 -1 2 -203 -17 -447 -42 -411 -42 -460 -45 -645 -41 -608 15 -1019 221 -1311 658 -274 410 -411 1073 -374 1809 16 318 36 487 90 767 17 84 30 155 30 158 0 3 -393 5 -873 5 l-872 0 -63 -167z" />
+              <path d="M6240 1877 l0 -1637 33 13 c321 135 440 189 642 292 964 488 1628 1033 1919 1575 l46 85 0 114 0 114 -57 -6 c-372 -41 -646 -32 -963 33 -268 55 -627 206 -875 368 -222 145 -457 351 -631 555 -48 56 -94 109 -101 117 -11 12 -13 -271 -13 -1623z" />
+              <path d="M5710 3032 c-66 -97 -242 -275 -343 -348 -169 -121 -377 -210 -594 -256 -106 -22 -124 -22 -880 -26 l-773 -3 0 -96 c0 -95 1 -97 44 -177 171 -312 463 -626 863 -929 319 -241 745 -498 1158 -698 186 -90 564 -253 571 -246 2 2 3 643 2 1424 l-3 1421 -45 -66z" />
+            </g>
+          </svg>
+        </a>
+
+        <!-- 4. Speaking (links to Duo clone) -->
+        <a href="https://duo-clone-omega.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Duo clone" class="showcase-icon flex items-center justify-center rounded-xl">
+          <svg class="h-[115px] sm:h-[132px] lg:h-[144px] w-auto" viewBox="0 21 297 255" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+            <path d="M194.388,69.011c-3.922,3.917-3.924,10.271-0.005,14.192c26.363,26.382,26.347,69.324-0.038,95.724 c-3.918,3.923-3.916,10.275,0.004,14.194c1.961,1.958,4.527,2.938,7.096,2.938c2.569,0,5.139-0.982,7.099-2.942 c34.202-34.224,34.219-89.895,0.037-124.103C204.664,65.095,198.308,65.091,194.388,69.011z" />
+            <path d="M156.868,97.801c-3.921,3.916-3.923,10.271-0.005,14.191c10.51,10.519,10.509,27.633-0.002,38.151 c-3.918,3.92-3.916,10.275,0.005,14.193c1.959,1.959,4.527,2.937,7.094,2.937c2.57,0,5.14-0.98,7.099-2.942 c18.329-18.341,18.33-48.186,0.002-66.526C167.144,93.882,160.788,93.88,156.868,97.801z" />
+            <path d="M253.01,24.56c-3.918-3.922-10.272-3.924-14.192-0.006c-3.922,3.918-3.924,10.273-0.005,14.193 c50.854,50.887,50.832,133.707-0.052,184.618c-3.919,3.92-3.917,10.275,0.004,14.193c1.96,1.958,4.526,2.938,7.095,2.938 c2.568,0,5.139-0.982,7.099-2.942C311.661,178.82,311.684,83.27,253.01,24.56z" />
+            <path d="M73.015,195.793c25.803-1.778,46.258-23.349,46.258-49.627c0-27.437-22.297-49.757-49.704-49.757 c-27.407,0-49.705,22.32-49.705,49.757c0,26.276,20.454,47.847,46.259,49.627c-19.32,0.743-36.335,7.723-48.193,19.86 C5.747,228.122-0.444,245.386,0.025,265.581c0.127,5.449,4.581,9.803,10.033,9.803H129.07c5.452,0,9.907-4.354,10.033-9.805 c0.469-20.196-5.724-37.462-17.907-49.931C109.339,203.514,92.331,196.536,73.015,195.793z M39.936,146.166 c0-16.367,13.293-29.685,29.633-29.685c16.34,0,29.632,13.317,29.632,29.685c0,16.37-13.292,29.688-29.632,29.688 C53.229,175.854,39.936,162.536,39.936,146.166z M20.559,255.311c1.307-10.39,5.233-18.983,11.729-25.63 c8.75-8.956,21.99-13.888,37.279-13.888c15.288,0,28.524,4.93,37.272,13.884c6.495,6.646,10.423,15.242,11.729,25.634H20.559z" />
+          </svg>
+        </a>
+
+        <!-- 5. WordPress logo (links to wodin-scanner) -->
+        <a href="https://wodin-scanner.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="wodin-scanner" class="showcase-icon flex items-center justify-center rounded-xl">
+          <svg class="h-[115px] sm:h-[132px] lg:h-[144px] w-auto" viewBox="0 0 122.52 122.523" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+            <path d="m8.708 61.26c0 20.802 12.089 38.779 29.619 47.298l-25.069-68.686c-2.916 6.536-4.55 13.769-4.55 21.388z" />
+            <path d="m96.74 58.608c0-6.495-2.333-10.993-4.334-14.494-2.664-4.329-5.161-7.995-5.161-12.324 0-4.831 3.664-9.328 8.825-9.328.233 0 .454.029.681.042-9.35-8.566-21.807-13.796-35.489-13.796-18.36 0-34.513 9.42-43.91 23.688 1.233.037 2.395.063 3.382.063 5.497 0 14.006-.667 14.006-.667 2.833-.167 3.167 3.994.337 4.329 0 0-2.847.335-6.015.501l19.138 56.925 11.501-34.493-8.188-22.434c-2.83-.166-5.511-.501-5.511-.501-2.832-.166-2.5-4.496.332-4.329 0 0 8.679.667 13.843.667 5.496 0 14.006-.667 14.006-.667 2.835-.167 3.168 3.994.337 4.329 0 0-2.853.335-6.015.501l18.992 56.494 5.242-17.517c2.272-7.269 4.001-12.49 4.001-16.989z" />
+            <path d="m62.184 65.857-15.768 45.819c4.708 1.384 9.687 2.141 14.846 2.141 6.12 0 11.989-1.058 17.452-2.979-.141-.225-.269-.464-.374-.724z" />
+            <path d="m107.376 36.046c.226 1.674.354 3.471.354 5.404 0 5.333-.996 11.328-3.996 18.824l-16.053 46.413c15.624-9.111 26.133-26.038 26.133-45.426.001-9.137-2.333-17.729-6.438-25.215z" />
+            <path d="m61.262 0c-33.779 0-61.262 27.481-61.262 61.26 0 33.783 27.483 61.263 61.262 61.263 33.778 0 61.265-27.48 61.265-61.263-.001-33.779-27.487-61.26-61.265-61.26zm0 119.715c-32.23 0-58.453-26.223-58.453-58.455 0-32.23 26.222-58.451 58.453-58.451 32.229 0 58.45 26.221 58.45 58.451 0 32.232-26.221 58.455-58.45 58.455z" />
+          </svg>
+        </a>
+
+        <!-- 6. Organic Flame / Smoke Swirl Silhouette -->
+        <a href="#project-6" aria-label="Project Flame Swirl" class="showcase-icon flex items-center justify-center lg:justify-end rounded-xl">
+          <svg class="h-[115px] sm:h-[132px] lg:h-[144px] w-auto" viewBox="0 0 108 146" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path
+              d="M83.5 4C86.5 14 82 22 73 27C61 33.5 54 44 55 55C40 54 27 64 26 78C25.2 89 32 97 41 101C33 104 25 102 19 96C11 89 4 98 3 111C2 123 5 133 8.5 141C11 130 16 123 26 122C42 120 62 122 74 106C76 108 78 110 79 112C90 104 99 88 100 68C101 53 95 44 85 43C86 35 83 28 79 25C87 21 90 12 83.5 4Z"
+              fill="currentColor"
+            />
+          </svg>
+        </a>
+
+      </div>
+    </main>
+
+    <!-- Bottom Footer -->
+    <footer class="w-full flex items-center justify-between">
+      <!-- Copyright Text -->
+      <p class="text-[15px] sm:text-[16px] font-normal text-[#e4e4ea] tracking-[-0.01em] leading-none">
+        © 2026 kavin.rocks
+      </p>
+
+      <!-- GitHub Octocat Icon -->
+      <a
+        href="https://github.com"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="GitHub Profile"
+        class="github-link inline-flex items-center justify-center rounded-full mr-0 sm:mr-[36px]"
+      >
+        <svg class="w-[26px] h-[26px]" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+          <path
+            fill-rule="evenodd"
+            clip-rule="evenodd"
+            d="M12 2C6.477 2 2 6.484 2 12.017C2 16.442 4.865 20.197 8.839 21.522C9.339 21.614 9.521 21.305 9.521 21.04C9.521 20.802 9.512 20.172 9.508 19.337C6.726 19.942 6.139 17.994 6.139 17.994C5.685 16.837 5.029 16.529 5.029 16.529C4.121 15.908 5.098 15.921 5.098 15.921C6.101 15.992 6.629 16.953 6.629 16.953C7.521 18.483 8.97 18.041 9.539 17.784C9.631 17.137 9.889 16.696 10.175 16.446C7.954 16.193 5.62 15.334 5.62 11.497C5.62 10.404 6.01 9.511 6.649 8.811C6.546 8.558 6.203 7.539 6.747 6.161C6.747 6.161 7.586 5.892 9.497 7.188C10.295 6.966 11.15 6.855 12 6.851C12.85 6.855 13.705 6.966 14.505 7.188C16.414 5.892 17.251 6.161 17.251 6.161C17.797 7.539 17.454 8.558 17.351 8.811C17.991 9.511 18.38 10.404 18.38 11.497C18.38 15.344 16.042 16.19 13.813 16.438C14.172 16.748 14.496 17.361 14.496 18.298C14.496 19.641 14.484 20.724 14.484 21.04C14.484 21.307 14.664 21.619 15.173 21.521C19.142 20.193 22 16.441 22 12.017C22 6.484 17.522 2 12 2Z"
+          />
+        </svg>
+      </a>
+    </footer>
+
+  </div>
+
+  <!-- Detected device type, fixed at bottom center -->
+  <div id="device-type" class="fixed bottom-3 left-1/2 -translate-x-1/2 text-white text-[13px] leading-none whitespace-nowrap pointer-events-none"></div>
+
+  <script>
+    (function () {
+      var ua = navigator.userAgent || "";
+      var touch = navigator.maxTouchPoints || 0;
+      var type, os;
+
+      // OS detection (iPadOS reports itself as a Mac, so check touch points)
+      if (/iPhone|iPod/.test(ua)) os = "iOS";
+      else if (/iPad/.test(ua) || (/Macintosh/.test(ua) && touch > 1)) os = "iPadOS";
+      else if (/Android/.test(ua)) os = "Android";
+      else if (/Windows/.test(ua)) os = "Windows";
+      else if (/CrOS/.test(ua)) os = "ChromeOS";
+      else if (/Macintosh|Mac OS X/.test(ua)) os = "macOS";
+      else if (/Linux/.test(ua)) os = "Linux";
+      else os = "Unknown OS";
+
+      // Device class
+      if (os === "iPadOS" || /Tablet|PlayBook|Silk/.test(ua) || (os === "Android" && !/Mobile/.test(ua))) {
+        type = "Tablet";
+      } else if (os === "iOS" || /Mobi|Android|IEMobile|Opera Mini/.test(ua) ||
+                 (navigator.userAgentData && navigator.userAgentData.mobile)) {
+        type = "Mobile";
+      } else {
+        type = "Desktop";
+      }
+
+      document.getElementById("device-type").textContent = type + " \u00b7 " + os;
+    })();
+  </script>
+
+</body>
+</html>
